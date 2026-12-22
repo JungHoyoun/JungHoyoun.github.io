@@ -9,7 +9,6 @@ description: Hoyoun Jung is an AI Research Scientist focused on LLM pretraining,
   <nav class="home-nav-links" aria-label="Sections">
     <a href="#about">About</a>
     <a href="#writing">Writing</a>
-    <a href="#work">Work</a>
   </nav>
 </header>
 
@@ -52,19 +51,6 @@ description: Hoyoun Jung is an AI Research Scientist focused on LLM pretraining,
     {% endif %}
   </section>
 
-  <section id="work" class="home-section" aria-labelledby="work-title">
-    <h2 id="work-title">Selected Work</h2>
-    <ul class="home-work-list">
-      <li>
-        <strong><a href="https://github.com/Dao-AILab/quack/pull/143">Non-Gated MoE Backward Fusion in QuACK</a></strong>
-        <span class="home-work-description">A fused backward path for non-gated MoE layers that makes training more efficient.</span>
-      </li>
-      <li>
-        <strong><a href="https://github.com/NVIDIA/Megatron-LM/pull/3345">Fused Linear Cross Entropy in Megatron-LM</a></strong>
-        <span class="home-work-description">A memory-efficient fused loss path for large language model training.</span>
-      </li>
-    </ul>
-  </section>
 
 </main>
 
